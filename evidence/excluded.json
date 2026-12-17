@@ -1,0 +1,90 @@
+[
+  {
+    "segment": "20250611153346",
+    "pair": 0,
+    "group": "flag",
+    "file": "pair_20250611153346_0_flag.bin",
+    "row": 7,
+    "col": 3
+  },
+  {
+    "segment": "20250611153346",
+    "pair": 1,
+    "group": "flag",
+    "file": "pair_20250611153346_1_flag.bin",
+    "row": 58,
+    "col": 1
+  },
+  {
+    "segment": "20250611170257",
+    "pair": 3,
+    "group": "flag",
+    "file": "pair_20250611170257_3_flag.bin",
+    "row": 57,
+    "col": 50
+  },
+  {
+    "segment": "20250611171318",
+    "pair": 1,
+    "group": "flag",
+    "file": "pair_20250611171318_1_flag.bin",
+    "row": 50,
+    "col": 42
+  },
+  {
+    "segment": "20250611172135",
+    "pair": 1,
+    "group": "flag",
+    "file": "pair_20250611172135_1_flag.bin",
+    "row": 79,
+    "col": 48
+  },
+  {
+    "segment": "20250611172135",
+    "pair": 2,
+    "group": "flag",
+    "file": "pair_20250611172135_2_flag.bin",
+    "row": 41,
+    "col": 41
+  },
+  {
+    "segment": "20250716055230",
+    "pair": 1,
+    "group": "flag",
+    "file": "pair_20250716055230_1_flag.bin",
+    "row": 16,
+    "col": 3
+  },
+  {
+    "segment": "20250716055230",
+    "pair": 2,
+    "group": "flag",
+    "file": "pair_20250716055230_2_flag.bin",
+    "row": 33,
+    "col": 3
+  },
+  {
+    "segment": "20250716055232",
+    "pair": 2,
+    "group": "flag",
+    "file": "pair_20250716055232_2_flag.bin",
+    "row": 72,
+    "col": 55
+  },
+  {
+    "segment": "20250716055233",
+    "pair": 2,
+    "group": "flag",
+    "file": "pair_20250716055233_2_flag.bin",
+    "row": 68,
+    "col": 54
+  },
+  {
+    "segment": "20250716055235",
+    "pair": 3,
+    "group": "flag",
+    "file": "pair_20250716055235_3_flag.bin",
+    "row": 62,
+    "col": 96
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "valid_cells": 2967,
+  "signatures": 1409,
+  "shift_valid": 2823,
+  "shift_hits": 0,
+  "tight": 1172,
+  "loose": 1409,
+  "max_residual": 0.0012700593290212898,
+  "norm_valid": 115432,
+  "matched": 113988,
+  "mapped_signature": 60421,
+  "withheld": 3955,
+  "keep": 42686,
+  "p95_residual": 0.0003807752800639719
+}

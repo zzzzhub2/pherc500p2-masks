@@ -1,0 +1,17 @@
+{
+  "pairs": 81,
+  "segments": 23,
+  "positive": 21,
+  "negative": 2,
+  "p": 6.604194641113281e-05,
+  "median_difference": 15.704357910156254,
+  "avg_keep": 24.538970721209495,
+  "avg_flag": 9.074773341049383,
+  "missing_chunks": 11,
+  "full_occupancy": {
+    "pairs": 75,
+    "positive": 21,
+    "avg_keep": 24.31388395182292,
+    "avg_flag": 9.727268717447915
+  }
+}

@@ -1,0 +1,6 @@
+PHerc. 500 P2 | fixed before requesting CT data for the second comparison
+
+Sample 12 unique complete 128 by 128 tiles per segment uniformly without replacement.
+Require nonnegative finite support at all bounding normalized nodes and omit the last extrapolated strip. Omit previous pair coordinates and their eight adjacent tiles. The random seed is 458139. Select without consulting CT values, inferred classes among valid nodes, or keep decisions. The observation unit is a level-zero depth profile. Exclude missing chunks with no replacements. Omit all-zero columns from every arm.
+
+Compute absolute difference between each profile's mean at depths 25 through 29 and at depths 31 through 35. Compare all usable profiles against the strict geometric training selection. The all-profile mean is also the exact expected mean from sampling the same number of profiles uniformly without replacement within that segment. Include a realized one-draw budget control with seed 7259, and a simpler selection requiring only four class 1 corners. Aggregate equally over segments with usable data and nonzero strict support. Report differences, sign counts and area costs, including failures. Expect stronger contrast on selected profiles. This measures a proxy for layer proximity. It is not an ink benchmark. Meshes may overlap in physical space.

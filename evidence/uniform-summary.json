@@ -1,0 +1,18 @@
+{
+  "planned": 276,
+  "missing_chunks": 10,
+  "segments": 23,
+  "skipped": [],
+  "positive": 20,
+  "negative": 3,
+  "median_gain": 3.3207302137966224,
+  "tiles": 266,
+  "usable": 4330430,
+  "relaxed_count": 2225136,
+  "selected": 1923200,
+  "all_mean": 31.63330759224121,
+  "random_mean": 31.618431350875074,
+  "relaxed_mean": 35.25275606688756,
+  "selected_mean": 35.338610404585864,
+  "gain": 3.7053028123446565
+}

@@ -1,0 +1,16 @@
+{
+  "segment": "20250611171745",
+  "verified": true,
+  "volume": "20250528085330",
+  "grid": "4.317um",
+  "canvas": [
+    4240,
+    10140
+  ],
+  "vertices": [
+    507,
+    212
+  ],
+  "keep_quads": 25036,
+  "sha256_xyz": "631a2524cacfed610003c2fd1a6ffce26f12c1fe122c388903282d01c296edf2"
+}

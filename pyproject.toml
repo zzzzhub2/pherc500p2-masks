@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pherc-masks"
+version = "1.0.0"
+description = "Training masks for registered PHerc. 500 P2 surface volumes"
+requires-python = ">=3.11"
+readme = "README.md"
+license = "MIT AND CC-BY-NC-4.0"
+license-files = ["LICENSE", "DATA-LICENSE.md"]
+dependencies = ["numpy>=1.26", "Pillow>=10.4"]
+
+[project.urls]
+Repository = "https://github.com/zzzzhub2/pherc500p2-masks"
+Documentation = "https://github.com/zzzzhub2/pherc500p2-masks/blob/main/docs/training.md"
+
+[project.optional-dependencies]
+study = ["scipy>=1.12"]
+zarr = ["zarr>=2.18.7,<3", "numcodecs>=0.12,<0.16"]
+
+[project.scripts]
+pherc-masks = "pherc_masks.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["pherc_masks*"]
+
+[tool.setuptools.package-data]
+pherc_masks = ["data/index.json", "data/*/*.tif", "data/*/*.json", "data/NOTICE.md"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E4","E7","E9","F","I","B","UP","SIM"]
